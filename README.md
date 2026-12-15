@@ -92,16 +92,16 @@ All of these are deployed and public. Tap any name to open it.
 
 <table align="center">
   <tr>
-    <td align="center" width="50%"><h3>🧑‍💻 <a href="https://mm-website-gules.vercel.app/">Portfolio</a></h3><sub>My personal site: experience, projects, clients and services</sub></td>
-    <td align="center" width="50%"><h3>🏢 <a href="https://infin8labs.vercel.app/">Infin8 Labs</a></h3><sub>The tech &amp; training studio I founded</sub></td>
+    <td align="center" width="50%"><h4>🧑‍💻<br/><a href="https://mm-website-gules.vercel.app/">Portfolio</a></h4><sub>My personal site: experience, projects, clients and services</sub></td>
+    <td align="center" width="50%"><h4>🏢<br/><a href="https://infin8labs.vercel.app/">Infin8 Labs</a></h4><sub>The tech &amp; training studio I founded</sub></td>
   </tr>
   <tr>
-    <td align="center"><h3>🏠 <a href="https://tenent.jntuhostelkhastalu.workers.dev/">Tenent</a></h3><sub>Verified PGs &amp; hostels in Hyderabad, no brokers</sub></td>
-    <td align="center"><h3>📸 <a href="https://snaponwheels.in/">SnapOn&shy;Wheels</a></h3><sub>AI photo booths for fests, weddings and corporate events</sub></td>
+    <td align="center"><h4>🏠<br/><a href="https://tenent.jntuhostelkhastalu.workers.dev/">Tenent</a></h4><sub>Verified PGs &amp; hostels in Hyderabad, no brokers</sub></td>
+    <td align="center"><h4>📸<br/><a href="https://snaponwheels.in/">SnapOn&shy;Wheels</a></h4><sub>AI photo booths for fests, weddings and corporate events</sub></td>
   </tr>
   <tr>
-    <td align="center"><h3>🍲 <a href="https://akshayapatra.jntuhostelkhastalu.workers.dev/">Akshaya&shy;seva</a></h3><sub>Neighbourhood board for free surplus food</sub></td>
-    <td align="center"><h3>📷 <a href="https://snaponn.vercel.app/">Snap Onn</a></h3><sub>Photo-booth brand landing site</sub></td>
+    <td align="center"><h4>🍲<br/><a href="https://akshayapatra.jntuhostelkhastalu.workers.dev/">Akshayaseva</a></h4><sub>Neighbourhood board for free surplus food</sub></td>
+    <td align="center"><h4>📷<br/><a href="https://snaponn.vercel.app/">Snap Onn</a></h4><sub>Photo-booth brand landing site</sub></td>
   </tr>
 </table>
 
