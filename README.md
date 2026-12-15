@@ -373,6 +373,8 @@ flowchart TD
 - A **data-warehousing platform** using **Pandas + PostgreSQL** for ingestion, transformation and reporting
 - Related **CRM** modules for customer and lead management
 
+`Python` `Django` `React` `PostgreSQL` `Pandas` `JWT` `REST APIs`
+
 </details>
 
 ---
@@ -408,8 +410,8 @@ Each skill below links to real work where I've used it.
 | 👁️ **Computer Vision** | MediaPipe · OpenCV · ONNX Runtime (background removal) · PySceneDetect<br/><sub>📍 SnapOnWheels · Mayavi</sub> |
 | ☁️ **Cloud & Edge** | **Cloudflare** (Workers, Pages, D1, R2, KV, Durable Objects, Cron Triggers, Workers Builds) · **AWS** (S3) · Vercel · Netlify<br/><sub>📍 Tenent · Akshayaseva · Spino</sub> |
 | 🟢 **Backend as a Service** | **Supabase** (Postgres, PostGIS, Auth, Edge Functions) · Firebase (FCM) · Upstash Redis<br/><sub>📍 Tenent · SnapOnWheels</sub> |
-| 🖥️ **Backend** | Flask · FastAPI · Django · Streamlit · Node.js · Express · REST API design · webhooks · HMAC signing · idempotency & retries · scheduling/cron · rate limiting<br/><sub>📍 SnapOnWheels · Voice Caller · Digiwood</sub> |
-| 🎨 **Frontend** | React · Next.js · Astro · Vite · Tailwind · Bootstrap · Framer Motion · Leaflet maps · **PWA** & service workers · i18n (Telugu, Hindi)<br/><sub>📍 Tenent · Portfolio · Infin8 Labs</sub> |
+| 🖥️ **Backend** | Flask · FastAPI · Django · Streamlit · Node.js · Express · REST API design · webhooks · HMAC signing · idempotency & retries · scheduling/cron · rate limiting<br/><sub>📍 Digiwood (Django) · SnapOnWheels · Voice Caller</sub> |
+| 🎨 **Frontend** | React · Next.js · Astro · Vite · Tailwind · Bootstrap · Framer Motion · Leaflet maps · **PWA** & service workers · i18n (Telugu, Hindi)<br/><sub>📍 Digiwood (React) · Tenent · Portfolio · Infin8 Labs</sub> |
 | 📱 **Mobile** | **Flutter** (Android, iOS, Web, macOS, Windows, Linux) · Dart · Provider · SQLCipher · secure storage · Capacitor<br/><sub>📍 Courseify · SnapOnWheels app</sub> |
 | 🗄️ **Databases** | PostgreSQL / PostGIS · MySQL (DBA, schema design) · SQLite / D1 · Delta tables · MongoDB · Redis<br/><sub>📍 Tenent · Digiwood · Nipun IT</sub> |
 | 🔐 **Security & Auth** | JWT · **WebAuthn passkeys** · Google OAuth · license keys & device binding · AES content encryption · code obfuscation<br/><sub>📍 Digiwood · Akshayaseva · SnapOnWheels · Courseify</sub> |
