@@ -10,17 +10,17 @@
 <p align="center">
   <a href="https://mm-website-gules.vercel.app/">
     <picture>
-      <source media="(max-width: 600px)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&pause=1200&color=36BCF7&center=true&vCenter=true&width=330&height=40&lines=Data+Engineer+%40+Spino;Ex-Full+Stack+Dev+%40+Digiwood;Spark+%E2%80%A2+Databricks+%E2%80%A2+AWS;Cloudflare+%2B+Supabase;GenAI+%E2%80%A2+Voice+%26+Vision+AI;Builder+%26+Teacher"/>
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=780&lines=Data+Engineer+%40+Spino+Technologies;Ex-Full+Stack+Developer+%40+Digiwood+Technologies;Spark+%E2%80%A2+Databricks+%E2%80%A2+Delta+Lake+%E2%80%A2+AWS;Shipping+on+Cloudflare+%2B+Supabase;GenAI+certified+%E2%80%A2+Voice+%26+vision+AI+in+production;Telugu+%E2%80%A2+Hindi+%E2%80%A2+English+%E2%80%94+builder+%26+teacher" alt="Data Engineer · Full-Stack · GenAI"/>
+      <source media="(max-width: 600px)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&pause=1200&color=36BCF7&center=true&vCenter=true&width=330&height=40&lines=Data+Engineer+%40+Spino;Founder+%40+Infin8+Labs;Ex-Full+Stack+Dev+%40+Digiwood;Spark+%E2%80%A2+Databricks+%E2%80%A2+AWS;Cloudflare+%2B+Supabase;GenAI+%E2%80%A2+Voice+%26+Vision+AI;Builder+%26+Teacher"/>
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=780&lines=Data+Engineer+%40+Spino+Technologies;Founder+%40+Infin8+Labs+%E2%80%94+tech+%26+training+studio;Ex-Full+Stack+Developer+%40+Digiwood+Technologies;Spark+%E2%80%A2+Databricks+%E2%80%A2+Delta+Lake+%E2%80%A2+AWS;Shipping+on+Cloudflare+%2B+Supabase;GenAI+certified+%E2%80%A2+Voice+%26+vision+AI+in+production;Telugu+%E2%80%A2+Hindi+%E2%80%A2+English+%E2%80%94+builder+%26+teacher" alt="Data Engineer · Full-Stack · GenAI"/>
     </picture>
   </a>
 </p>
 
 <p align="center">
   <a href="https://mm-website-gules.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-mm--website-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://infin8labs.vercel.app/"><img src="https://img.shields.io/badge/Studio-Infin8%20Labs-7C3AED?style=for-the-badge&logo=react&logoColor=white" alt="Infin8 Labs"/></a>
+  <a href="https://infin8labs.vercel.app/"><img src="https://img.shields.io/badge/Founder-Infin8%20Labs-7C3AED?style=for-the-badge&logo=react&logoColor=white" alt="Founder, Infin8 Labs"/></a>
   <a href="https://www.linkedin.com/in/mahesh-madduluri-8b0149317/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://x.com/Mahesh_1282/"><img src="https://img.shields.io/badge/X-@Mahesh__1282-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+  <a href="https://x.com/Mahesh_M128"><img src="https://img.shields.io/badge/X-@Mahesh__M128-000000?style=for-the-badge&logo=x&logoColor=white" alt="X @Mahesh_M128"/></a>
   <a href="mailto:maddulurimahesh128@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://drive.google.com/file/d/1Rr2LhPu3mmfrmue1OHdPn69DipKMMydw/view?usp=drive_link"><img src="https://img.shields.io/badge/Resume-View-34A853?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume"/></a>
 </p>
@@ -38,8 +38,9 @@
 > [!TIP]
 > **⚡ 30-second summary for recruiters**
 > - **Data Engineer** at Spino Technologies. I build AdTech lakehouse pipelines on **Spark, Databricks, Delta Lake and AWS** for a US/Canada client.
+> - **Founder of [Infin8 Labs](https://infin8labs.vercel.app/)**, a Hyderabad tech and training studio that delivers web, data and AI projects for clients and trains students.
 > - **Former Full Stack Developer** at Digiwood Technologies, Bengaluru, where I built **banking analytics** products with real-time dashboards, JWT auth and a Pandas + PostgreSQL warehouse.
-> - **Product builder:** I've built **20+ projects** and have **6 in active development**, live on **Cloudflare + Supabase**. They include a hostel marketplace, a **multilingual AI voice agent**, an AI photo-booth business and a **Flutter** EdTech app for 6 platforms.
+> - **Product builder:** I've built **20+ projects**, and **6 are live** for anyone to try, including a [hostel marketplace](https://tenent.jntuhostelkhastalu.workers.dev/), an [AI photo-booth business](https://snaponwheels.in/) and a [food-sharing board](https://akshayapatra.jntuhostelkhastalu.workers.dev/) on **Cloudflare + Supabase**. I'm also building a **multilingual AI voice agent** and a **Flutter** EdTech app for 6 platforms.
 > - **GenAI in production:** multi-LLM routing (NVIDIA NIM, Groq, Gemini, Ollama), Whisper speech-to-text, local vision LLMs and computer vision. I hold a **Generative AI course certificate**.
 > - **Teacher at heart:** I've trained students and graduates in Python, web development and AI through Infin8 Labs, Courseify and my YouTube channel.
 
@@ -53,29 +54,29 @@ I moved from **civil engineering** into software by building things, and I still
 
 ```python
 class Mahesh:
-    role   = "Data Engineer"
-    also   = ["Full-Stack Dev",
-              "GenAI Builder",
-              "Teacher"]
-    now    = "Spino Technologies"
-    before = "Digiwood, Bengaluru"
-    studio = "Infin8 Labs"
-    base   = "Hyderabad, India"
+    role    = "Data Engineer"
+    founder = "Infin8 Labs"
+    also    = ["Full-Stack Dev",
+               "GenAI Builder",
+               "Teacher"]
+    now     = "Spino Technologies"
+    before  = "Digiwood, BLR"
+    base    = "Hyderabad, India"
 
-    data   = ["Spark",
-              "Databricks",
-              "Delta Lake",
-              "AWS S3"]
-    edge   = ["Cloudflare",
-              "Supabase"]
-    gen_ai = ["NIM", "Groq",
-              "Gemini", "Ollama",
-              "Whisper"]
-    apps   = ["Flutter",
-              "Next.js",
-              "Astro", "FastAPI"]
-    speaks = ["Telugu", "Hindi",
-              "English"]
+    data    = ["Spark",
+               "Databricks",
+               "Delta Lake",
+               "AWS S3"]
+    edge    = ["Cloudflare",
+               "Supabase"]
+    gen_ai  = ["NIM", "Groq",
+               "Gemini", "Ollama",
+               "Whisper"]
+    apps    = ["Flutter",
+               "Next.js",
+               "Astro", "FastAPI"]
+    speaks  = ["Telugu", "Hindi",
+               "English"]
 
     def motto(self):
         return ("Build it free, "
@@ -85,7 +86,24 @@ class Mahesh:
 
 ---
 
-## 🌐 My Websites
+## 🌍 Live Now
+
+All of these are deployed and public. Tap any name to open it.
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%"><h3>🧑‍💻 <a href="https://mm-website-gules.vercel.app/">Portfolio</a></h3><sub>My personal site: experience, projects, clients and services</sub></td>
+    <td align="center" width="50%"><h3>🏢 <a href="https://infin8labs.vercel.app/">Infin8 Labs</a></h3><sub>The tech &amp; training studio I founded</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><h3>🏠 <a href="https://tenent.jntuhostelkhastalu.workers.dev/">Tenent</a></h3><sub>Verified PGs &amp; hostels in Hyderabad, no brokers</sub></td>
+    <td align="center"><h3>📸 <a href="https://snaponwheels.in/">SnapOn&shy;Wheels</a></h3><sub>AI photo booths for fests, weddings and corporate events</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><h3>🍲 <a href="https://akshayapatra.jntuhostelkhastalu.workers.dev/">Akshaya&shy;seva</a></h3><sub>Neighbourhood board for free surplus food</sub></td>
+    <td align="center"><h3>📷 <a href="https://snaponn.vercel.app/">Snap Onn</a></h3><sub>Photo-booth brand landing site</sub></td>
+  </tr>
+</table>
 
 ### 🧑‍💻 Personal Portfolio
 <a href="https://mm-website-gules.vercel.app/"><img src="https://img.shields.io/badge/Visit-mm--website-0F2027?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit portfolio"/></a>
@@ -93,10 +111,10 @@ class Mahesh:
 My experience, projects (Full-Stack, Data Engineering, Web Scraping, Data Entry, Multimedia), team, clients and services.<br/>
 `Next.js` `TypeScript` `Tailwind` `Framer Motion` `Vercel`
 
-### 🏢 Infin8 Labs
+### 🏢 Infin8 Labs, founded by me
 <a href="https://infin8labs.vercel.app/"><img src="https://img.shields.io/badge/Visit-infin8labs-7C3AED?style=for-the-badge&logo=react&logoColor=white" alt="Visit Infin8 Labs"/></a>
 
-A Hyderabad tech and training studio. It covers **web development, data engineering, AI integrations, training, finance and multimedia** for schools, academies, CA firms and businesses.<br/>
+I **founded and run** Infin8 Labs, a Hyderabad tech and training studio. We deliver **web development, data engineering, AI integrations, training, finance and multimedia** work for schools, academies, CA firms and businesses.<br/>
 `React` `TypeScript` `Vite` `Framer Motion` `Lenis` `Express`
 
 ---
@@ -113,7 +131,7 @@ A Hyderabad tech and training studio. It covers **web development, data engineer
     <td align="center"><h3>💻 420+</h3><sub>commits to my own repos</sub></td>
   </tr>
   <tr>
-    <td align="center"><h3>🌍 5</h3><sub>live public products</sub></td>
+    <td align="center"><h3>🌍 6</h3><sub>live sites &amp; products</sub></td>
     <td align="center"><h3>📱 6</h3><sub>platforms from one Flutter app</sub></td>
   </tr>
   <tr>
@@ -170,11 +188,12 @@ flowchart TD
 
 </details>
 
-<details>
-<summary><b>🏢 Infin8 Labs, Tech & Training Studio, Hyderabad</b> &nbsp;·&nbsp; <a href="https://infin8labs.vercel.app/">infin8labs.vercel.app</a></summary>
+<details open>
+<summary><b>🏢 Founder, Infin8 Labs, Hyderabad</b> &nbsp;·&nbsp; <a href="https://infin8labs.vercel.app/">infin8labs.vercel.app</a></summary>
 
 <br/>
 
+- **Founded and run the studio:** I lead the team, work directly with clients and deliver projects end to end
 - **Project development:** custom web apps, enterprise portals, scraping and automation tools
 - **AI integrations and courses:** hands-on training and production work with ChatGPT, Gemini, agentic workflows and LLM-powered automation
 - **Training:** career-focused courses in Python, HTML and modern frameworks (Django, REST APIs)
@@ -205,9 +224,9 @@ flowchart TD
 |---|---|
 | 🏠 **[Tenent](https://tenent.jntuhostelkhastalu.workers.dev/)**<br/><sub>🟢 Live, shipping weekly</sub> | Verified hostels & PGs straight from owners, no brokers. A mobile-first PWA for Hyderabad.<br/><sub>Astro 5 · React · TypeScript · Cloudflare Workers, R2, KV · Supabase (Postgres + PostGIS)</sub> |
 | 📞 **AI Voice Caller**<br/><sub>🟢 Active</sub> | Phones PG owners in Telugu, Hindi and English to refresh free beds and onboard new listings into Tenent.<br/><sub>Python · FastAPI · NVIDIA NIM, Groq, Gemini, Ollama · Whisper · edge-tts</sub> |
-| 🍲 **Akshayaseva**<br/><sub>🟢 Pilot</sub> | Neighbourhood board for free surplus food, annadanam and volunteer requests.<br/><sub>Cloudflare Workers · D1 · Durable Objects · Passkeys (WebAuthn) · Web Push</sub> |
+| 🍲 **[Akshayaseva](https://akshayapatra.jntuhostelkhastalu.workers.dev/)**<br/><sub>🟢 Live pilot</sub> | Neighbourhood board for free surplus food, annadanam and volunteer requests.<br/><sub>Cloudflare Workers · D1 · Durable Objects · Passkeys (WebAuthn) · Web Push</sub> |
 | 🎬 **Mayavi**<br/><sub>🟢 Active</sub> | Local AI video-editing companion for Shotcut: auto-edit, review and export.<br/><sub>Python · Streamlit · Ollama vision models · faster-whisper · PySceneDetect</sub> |
-| 📸 **SnapOnWheels**<br/><sub>🟢 In production since 2025</sub> | Commercial AI photo-booth platform with licensing, payments and kiosks.<br/><sub>Flask · MediaPipe · OpenCV · ONNX · Supabase · Razorpay · Capacitor</sub> |
+| 📸 **[SnapOnWheels](https://snaponwheels.in/)**<br/><sub>🟢 Live, in business since 2025</sub> | Commercial AI photo-booth platform with licensing, payments and kiosks.<br/><sub>Flask · MediaPipe · OpenCV · ONNX · Supabase · Razorpay · Capacitor</sub> |
 | 🗺️ **Tenent Data Scraper**<br/><sub>🟢 Active</sub> | OpenStreetMap discovery of 351 Hyderabad PGs and hostels, turned into CSVs ready for admin import.<br/><sub>Python · osmium · OpenStreetMap</sub> |
 
 ---
@@ -268,7 +287,7 @@ flowchart TD
 - **Monetisation:** **Razorpay** UPI payments, a license-key system (trials, suspend/extend/revoke, device binding) on **Supabase** + an Edge Function
 - **Owner admin dashboard:** licenses, payments, revenue, plans and devices, deployed as a static Supabase-backed site
 - **Mobile:** PWA + **Capacitor** wrapper for iOS/Android, with obfuscated production builds
-- **Marketing site:** Next.js + Framer Motion
+- **Marketing site ([snaponwheels.in](https://snaponwheels.in/)):** Next.js 16 + Framer Motion, with booth modes, gallery, pricing, franchise and a contact form
 
 </details>
 
@@ -313,7 +332,7 @@ flowchart TD
 </details>
 
 <details>
-<summary><b>🍲 Akshayaseva: food-sharing board on Cloudflare's free tier</b></summary>
+<summary><b>🍲 Akshayaseva: food-sharing board on Cloudflare's free tier</b> &nbsp;·&nbsp; <a href="https://akshayapatra.jntuhostelkhastalu.workers.dev/">Live</a></summary>
 
 <br/>
 
@@ -362,17 +381,18 @@ flowchart TD
 
 | Project | What it is · stack |
 |---|---|
-| 🌐 **[Portfolio Website](https://mm-website-gules.vercel.app/)** | My personal site and project showcase<br/><sub>Next.js · TypeScript · Tailwind · Framer Motion · Vercel</sub> |
-| 🏢 **[Infin8 Labs](https://infin8labs.vercel.app/)** | Studio website with interactive hero, services, team, clients and a contact backend<br/><sub>React · TypeScript · Vite · Framer Motion · Lenis · Express · Nodemailer</sub> |
-| 📷 **[Snap Onn](https://snaponn.vercel.app/)** | Photo-booth brand landing site<br/><sub>HTML · CSS · JavaScript</sub> |
-| 🎓 **[Courseify Backend Data](https://github.com/Mahesh-1282/courseify-backend-data)** | LMS backend data modelling and notebooks<br/><sub>Python · Jupyter</sub> |
-| 🔳 **[QR-Maker](https://github.com/Mahesh-1282/QR-Maker)** | Generate QR codes for any text or data<br/><sub>JavaScript</sub> |
-| 🍋 **[Lemon Crafts](https://github.com/Mahesh-1282/Lemon_Crafts)** | Website for a crafts start-up<br/><sub>HTML · CSS · JavaScript</sub> |
-| 📈 **Databricks Dashboards** | Production reporting dashboards at Spino<br/><sub>Databricks · Python · MySQL</sub> |
-| ⚡ **Pipeline Optimization** | Spark module tuning and reusable utility modules at Spino<br/><sub>AWS · Databricks · Spark · MySQL</sub> |
-| 🕷️ **Financial Scraper** | Automated financial-data aggregation and reporting for a CA firm<br/><sub>Python · BeautifulSoup · Scrapy · Pandas</sub> |
-| 🗄️ **MySQL DBA** | Database administration, schema migrations and scalable data design for Nipun IT<br/><sub>MySQL · SQL</sub> |
-| 🎞️ **[Mana Badi](https://www.youtube.com/@mana_badi_128)** | Animated educational videos on YouTube<br/><sub>Adobe Premiere · video tools</sub> |
+| 🌐 **[Portfolio Website](https://mm-website-gules.vercel.app/)**<br/><sub>🟢 Live</sub> | My personal site and project showcase<br/><sub>Next.js · TypeScript · Tailwind · Framer Motion · Vercel</sub> |
+| 🏢 **[Infin8 Labs](https://infin8labs.vercel.app/)**<br/><sub>🟢 Live · my studio</sub> | Website for the studio I founded: interactive hero, services, team, clients and a contact backend<br/><sub>React · TypeScript · Vite · Framer Motion · Lenis · Express · Nodemailer</sub> |
+| 📸 **[SnapOnWheels Website](https://snaponwheels.in/)**<br/><sub>🟢 Live · snaponwheels.in</sub> | Marketing site for my AI photo-booth business: booth modes, event gallery, pricing, franchise and contact form<br/><sub>Next.js 16 · React 19 · Framer Motion · Nodemailer</sub> |
+| 📷 **[Snap Onn](https://snaponn.vercel.app/)**<br/><sub>🟢 Live</sub> | Photo-booth brand landing site<br/><sub>HTML · CSS · JavaScript</sub> |
+| 🎓 **[Courseify Backend Data](https://github.com/Mahesh-1282/courseify-backend-data)**<br/><sub>📦 Repo</sub> | LMS backend data modelling and notebooks<br/><sub>Python · Jupyter</sub> |
+| 🔳 **[QR-Maker](https://github.com/Mahesh-1282/QR-Maker)**<br/><sub>📦 Repo</sub> | Generate QR codes for any text or data<br/><sub>JavaScript</sub> |
+| 🍋 **[Lemon Crafts](https://github.com/Mahesh-1282/Lemon_Crafts)**<br/><sub>📦 Repo</sub> | Website for a crafts start-up<br/><sub>HTML · CSS · JavaScript</sub> |
+| 📈 **Databricks Dashboards**<br/><sub>💼 At Spino</sub> | Production reporting dashboards<br/><sub>Databricks · Python · MySQL</sub> |
+| ⚡ **Pipeline Optimization**<br/><sub>💼 At Spino</sub> | Spark module tuning and reusable utility modules<br/><sub>AWS · Databricks · Spark · MySQL</sub> |
+| 🕷️ **Financial Scraper**<br/><sub>🤝 Client work</sub> | Automated financial-data aggregation and reporting for a CA firm<br/><sub>Python · BeautifulSoup · Scrapy · Pandas</sub> |
+| 🗄️ **MySQL DBA**<br/><sub>🤝 Client work</sub> | Database administration, schema migrations and scalable data design for Nipun IT<br/><sub>MySQL · SQL</sub> |
+| 🎞️ **[Mana Badi](https://www.youtube.com/@mana_badi_128)**<br/><sub>▶️ YouTube</sub> | Animated educational videos<br/><sub>Adobe Premiere · video tools</sub> |
 
 ---
 
@@ -397,7 +417,7 @@ Each skill below links to real work where I've used it.
 | 🧪 **Testing** | Playwright E2E · pytest · unittest · persona & scenario test labs<br/><sub>📍 Akshayaseva · Voice Caller · Mayavi</sub> |
 | 🚚 **DevOps & Delivery** | Git & GitHub · Wrangler CI/CD · Vercel deploys · kiosk deploys on Windows, macOS and Raspberry Pi · installers & offline bundles · Linux<br/><sub>📍 SnapOnWheels · Tenent</sub> |
 | 🕷️ **Data Acquisition** | BeautifulSoup · Scrapy · Requests · public job APIs · OpenStreetMap (osmium) · Google Places<br/><sub>📍 CA firm · Tenent · Benchsales</sub> |
-| 🤝 **Professional** | Teaching & mentoring · client handling · hiring & leading small teams · product ownership · MS Office · Google Workspace · Adobe Premiere<br/><sub>📍 Infin8 Labs · Freelance</sub> |
+| 🤝 **Professional** | Founding & running a studio · teaching & mentoring · client handling · hiring & leading small teams · product ownership · MS Office · Google Workspace · Adobe Premiere<br/><sub>📍 Infin8 Labs · Freelance</sub> |
 
 ### 🛠️ Tech Stack
 
@@ -477,7 +497,7 @@ flowchart TD
 
 I teach in my free time. Here's where:
 
-- **Infin8 Labs training:** hands-on courses in **Python, HTML, Django, REST APIs**, and **AI tools** (ChatGPT, Gemini, agentic workflows) for students and graduates
+- **Infin8 Labs training (my studio):** hands-on courses in **Python, HTML, Django, REST APIs**, and **AI tools** (ChatGPT, Gemini, agentic workflows) for students and graduates
 - **Courseify:** a free, bilingual (**English + Telugu**) app that teaches programming offline
 - **Mana Badi on [YouTube](https://www.youtube.com/@mana_badi_128):** animated educational videos
 - **Dhatre Academy:** subject training and curriculum consulting for a training institute
@@ -539,7 +559,7 @@ I'm open to **Data Engineering**, **Backend** and **GenAI / AI-product** roles, 
   <a href="https://mm-website-gules.vercel.app/"><img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
   <a href="https://infin8labs.vercel.app/"><img src="https://img.shields.io/badge/Infin8%20Labs-7C3AED?style=for-the-badge&logo=react&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/mahesh-madduluri-8b0149317/"><img src="https://img.shields.io/badge/LinkedIn-500%2B%20connections-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://x.com/Mahesh_1282/"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/></a>
+  <a href="https://x.com/Mahesh_M128"><img src="https://img.shields.io/badge/X-@Mahesh__M128-000000?style=for-the-badge&logo=x&logoColor=white"/></a>
   <a href="https://www.instagram.com/mahesh_madduluri_128/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
   <a href="https://www.youtube.com/@mana_badi_128"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
   <a href="mailto:maddulurimahesh128@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
