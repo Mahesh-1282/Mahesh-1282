@@ -29,7 +29,7 @@
   <img src="https://komarev.com/ghpvc/?username=Mahesh-1282&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views"/>
   <img src="https://img.shields.io/badge/Based%20in-Hyderabad%2C%20India-FF9933?style=flat" alt="Location"/>
   <img src="https://img.shields.io/badge/Experience-3%2B%20yrs%20industry-1F6FEB?style=flat" alt="Experience"/>
-  <img src="https://img.shields.io/badge/Generative%20AI-Certified-8E75B2?style=flat&logo=googlegemini&logoColor=white" alt="GenAI certified"/>
+  <a href="https://lnkd.in/p/g53ezuY5"><img src="https://img.shields.io/badge/GenAI%20Engineering-with%20Databricks-FF3621?style=flat&logo=databricks&logoColor=white" alt="Generative AI Engineering with Databricks certificate"/></a>
   <img src="https://img.shields.io/badge/Open%20to-Data%20Eng%20%7C%20Backend%20%7C%20AI%20roles-2ea44f?style=flat" alt="Open to work"/>
 </p>
 
@@ -41,7 +41,7 @@
 > - **Founder of [Infin8 Labs](https://infin8labs.vercel.app/)**, a Hyderabad tech and training studio that delivers web, data and AI projects for clients and trains students.
 > - **Former Full Stack Developer** at Digiwood Technologies, Bengaluru, where I built **banking analytics** products with real-time dashboards, JWT auth and a Pandas + PostgreSQL warehouse.
 > - **Product builder:** I've built **20+ projects**, and **6 are live** for anyone to try, including a [hostel marketplace](https://tenent.jntuhostelkhastalu.workers.dev/), an [AI photo-booth business](https://snaponwheels.in/) and a [food-sharing board](https://akshayapatra.jntuhostelkhastalu.workers.dev/) on **Cloudflare + Supabase**. I'm also building a **multilingual AI voice agent** and a **Flutter** EdTech app for 6 platforms.
-> - **GenAI in production:** multi-LLM routing (NVIDIA NIM, Groq, Gemini, Ollama), Whisper speech-to-text, local vision LLMs and computer vision. I hold a **Generative AI course certificate**.
+> - **GenAI in production:** multi-LLM routing (NVIDIA NIM, Groq, Gemini, Ollama), Whisper speech-to-text, local vision LLMs and computer vision. I completed the **[Generative AI Engineering with Databricks](https://lnkd.in/p/g53ezuY5)** course (July 2025).
 > - **Teacher at heart:** I've trained students and graduates in Python, web development and AI through Infin8 Labs, Courseify and my YouTube channel.
 
 ---
@@ -404,7 +404,7 @@ Each skill below links to real work where I've used it.
 |---|---|
 | 💬 **Languages** | Python · SQL · TypeScript · JavaScript · Dart · Scala · HTML/CSS · Bash<br/><sub>📍 Used across all my work</sub> |
 | 🧪 **Data Engineering** | Apache Spark (PySpark, Scala) · Spark performance tuning · **Databricks** (Notebooks, Jobs, SQL, Dashboards, Apps, Secrets) · **Delta Lake** (MERGE / upserts) · **Medallion architecture** · batch & streaming ETL/ELT · data warehousing · data modelling · Pandas<br/><sub>📍 Spino (AdTech) · Benchsales · Digiwood</sub> |
-| 🤖 **Generative AI** | Multi-provider **LLM routing & fallback** (NVIDIA NIM, Groq, Gemini, Ollama) · local LLMs (Qwen, Gemma) · prompt engineering · structured extraction · LLM-as-reviewer loops · agentic workflows · **voice agents** (STT → LLM → TTS) · Whisper · edge-tts · AI-assisted development (Claude Code)<br/><sub>📍 Voice Caller · Mayavi · Benchsales · Infin8 AI courses</sub> |
+| 🤖 **Generative AI** | Multi-provider **LLM routing & fallback** (NVIDIA NIM, Groq, Gemini, Ollama) · local LLMs (Qwen, Gemma) · prompt engineering · structured extraction · LLM-as-reviewer loops · agentic workflows · **voice agents** (STT → LLM → TTS) · Whisper · edge-tts · AI-assisted development (Claude Code)<br/><sub>📍 Voice Caller · Mayavi · Benchsales · Infin8 AI courses · Databricks GenAI certificate</sub> |
 | 👁️ **Computer Vision** | MediaPipe · OpenCV · ONNX Runtime (background removal) · PySceneDetect<br/><sub>📍 SnapOnWheels · Mayavi</sub> |
 | ☁️ **Cloud & Edge** | **Cloudflare** (Workers, Pages, D1, R2, KV, Durable Objects, Cron Triggers, Workers Builds) · **AWS** (S3) · Vercel · Netlify<br/><sub>📍 Tenent · Akshayaseva · Spino</sub> |
 | 🟢 **Backend as a Service** | **Supabase** (Postgres, PostGIS, Auth, Edge Functions) · Firebase (FCM) · Upstash Redis<br/><sub>📍 Tenent · SnapOnWheels</sub> |
@@ -485,11 +485,12 @@ flowchart TD
 
 ---
 
-## 📜 Certifications
+## 📜 Licenses & Certifications
 
-> 🤖 **Generative AI course certificate**<br/>
-> LLMs, prompt engineering and building GenAI applications<br/>
-> [View on LinkedIn →](https://www.linkedin.com/in/mahesh-madduluri-8b0149317/details/certifications/)
+> 🤖 **Generative AI Engineering with Databricks**<br/>
+> Course completed · *July 2025*<br/>
+> Building, evaluating and deploying GenAI applications (LLMs, RAG, agents) on the Databricks platform<br/><br/>
+> <a href="https://lnkd.in/p/g53ezuY5"><img src="https://img.shields.io/badge/View%20certificate-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="View certificate on LinkedIn"/></a>
 
 ---
 
